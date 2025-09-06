@@ -5,3 +5,6 @@ edition = "2024"
 
 [dependencies]
 actix-web = "4"
+sea-orm = { version = "2.0.0-rc.6", features = ["sqlx-postgres", "runtime-tokio-native-tls"] }
+dotenvy = "0.15"
+tokio = { version = "1", features = ["full"] }
